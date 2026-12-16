@@ -1,5 +1,8 @@
 # Ciclo4 — MVP v0.1
 
+[![Ciclo4 CI](https://github.com/paulohcprado/ciclo4/actions/workflows/ci.yml/badge.svg)](https://github.com/paulohcprado/ciclo4/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 > Plataforma web simples e visual para PMEs aplicarem ciclos contínuos de 4 semanas (**PDSA / PDCA**) para descobrir problemas, priorizar iniciativas com números primos e rodar MVPs em 1 mês.
 > **É grátis e sempre será. Para sempre.** • Projeto Piloto para Incubadora de Startups 2027.
 
