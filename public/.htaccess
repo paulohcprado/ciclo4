@@ -1,0 +1,14 @@
+Options -Indexes
+RewriteEngine On
+
+# Bloquear acesso direto aos arquivos JSON de dados (Privacy by Design)
+RewriteRule ^data/ - [F,L]
+
+# Rotas da API PHP do Ciclo4
+RewriteRule ^api/analytics/?$ api/analytics.php [L,QSA]
+RewriteRule ^api/workspaces/?$ api/workspaces.php [L,QSA]
+RewriteRule ^api/workspaces/([^/]+)/?$ api/workspace.php?companyCode=$1 [L,QSA]
+RewriteRule ^api/workspaces/([^/]+)/initiatives/?$ api/initiatives.php?companyCode=$1 [L,QSA]
+RewriteRule ^api/workspaces/([^/]+)/votes/?$ api/votes.php?companyCode=$1 [L,QSA]
+RewriteRule ^api/workspaces/([^/]+)/cycle/?$ api/cycle.php?companyCode=$1 [L,QSA]
+RewriteRule ^api/workspaces/([^/]+)/ai-suggest/?$ api/ai-suggest.php?companyCode=$1 [L,QSA]

@@ -1,0 +1,15 @@
+# Secrets & environment files (NEVER commit)
+.env
+.env.*
+
+# Runtime local data (keep only exemplo-demo.json)
+data/workspaces/*.json
+!data/workspaces/exemplo-demo.json
+data/analytics.json
+
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+ciclo4-pcestari.zip
+.api-backup-tmp/

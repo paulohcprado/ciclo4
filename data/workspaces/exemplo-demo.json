@@ -1,0 +1,188 @@
+{
+  "companyCode": "exemplo-demo",
+  "companyName": "Padaria & Café Central",
+  "pin": "1234",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-14T18:30:00.000Z",
+  "currentCycleNumber": 1,
+  "participants": [
+    {
+      "id": "part-ana",
+      "name": "Ana Clara",
+      "area": "Atendimento",
+      "role": "facilitator",
+      "joinedAt": "2026-12-01T09:05:00.000Z"
+    },
+    {
+      "id": "part-bruno",
+      "name": "Bruno Rocha",
+      "area": "Produção & Forno",
+      "role": "participant",
+      "joinedAt": "2026-12-01T09:08:00.000Z"
+    },
+    {
+      "id": "part-carla",
+      "name": "Carla Mendes",
+      "area": "Financeiro & Compras",
+      "role": "participant",
+      "joinedAt": "2026-12-01T09:12:00.000Z"
+    },
+    {
+      "id": "part-diego",
+      "name": "Diego Souza",
+      "area": "Delivery & Marketing",
+      "role": "participant",
+      "joinedAt": "2026-12-01T09:15:00.000Z"
+    }
+  ],
+  "cycles": [
+    {
+      "cycleNumber": 1,
+      "status": "voting",
+      "votingMode": "open",
+      "startedAt": "2026-12-01T09:00:00.000Z",
+      "closedAt": null,
+      "winningInitiativeId": "init-1",
+      "initiatives": [
+        {
+          "id": "init-1",
+          "howCanWe": "Como podemos reduzir a fila do caixa no horário de pico da manhã sem contratar mais atendentes?",
+          "forWhom": "Clientes com pressa entre 7h e 9h30 e operadores de caixa",
+          "whoActs": "Ana Clara e equipe de Atendimento",
+          "when": "Segunda a sexta, das 7h às 9h30 (teste de 2 semanas)",
+          "expectedResult": "Reduzir o tempo médio de fila de 6 minutos para menos de 2 minutos e evitar desistências",
+          "createdByParticipantId": "part-ana",
+          "createdAt": "2026-12-01T09:20:00.000Z"
+        },
+        {
+          "id": "init-2",
+          "howCanWe": "Como podemos diminuir a perda de pães e salgados que sobram no fim do dia?",
+          "forWhom": "Operação da cozinha e margem de lucro da padaria",
+          "whoActs": "Bruno Rocha e equipe de Produção",
+          "when": "Todos os dias a partir das 18h30",
+          "expectedResult": "Cortar o desperdício diário em 40% criando um combo de fim de tarde com desconto",
+          "createdByParticipantId": "part-bruno",
+          "createdAt": "2026-12-01T09:25:00.000Z"
+        },
+        {
+          "id": "init-3",
+          "howCanWe": "Como podemos padronizar os pedidos de café da manhã corporativo pelo WhatsApp?",
+          "forWhom": "Empresas vizinhas que encomendam kits e equipe de atendimento",
+          "whoActs": "Diego Souza e Ana Clara",
+          "when": "Pedidos recebidos até 17h do dia anterior",
+          "expectedResult": "Aumentar o ticket médio corporativo em 25% e zerar erros de entrega",
+          "createdByParticipantId": "part-diego",
+          "createdAt": "2026-12-01T09:30:00.000Z"
+        },
+        {
+          "id": "init-4",
+          "howCanWe": "Como podemos evitar que falte farinha especial ou queijo nas vésperas de feriado?",
+          "forWhom": "Padeiros e clientes que buscam itens tradicionais",
+          "whoActs": "Carla Mendes e Bruno Rocha",
+          "when": "Revisão toda terça-feira às 14h",
+          "expectedResult": "Zerar rupturas de estoque dos 10 ingredientes mais vendidos durante 30 dias",
+          "createdByParticipantId": "part-carla",
+          "createdAt": "2026-12-01T09:35:00.000Z"
+        },
+        {
+          "id": "init-5",
+          "howCanWe": "Como podemos melhorar a temperatura e crocância dos pedidos enviados por delivery?",
+          "forWhom": "Clientes que pedem via aplicativo em um raio de 4 km",
+          "whoActs": "Diego Souza e balcão de expedição",
+          "when": "Fins de semana das 8h às 12h",
+          "expectedResult": "Elevar a nota de avaliação da embalagem no app de 4,2 para 4,7 estrelas",
+          "createdByParticipantId": "part-diego",
+          "createdAt": "2026-12-01T09:40:00.000Z"
+        },
+        {
+          "id": "init-6",
+          "howCanWe": "Como podemos sinalizar melhor os horários das fornadas de pão francês quentinho?",
+          "forWhom": "Moradores do bairro que passam na rua",
+          "whoActs": "Ana Clara e Bruno Rocha",
+          "when": "Fornadas das 7h, 11h, 15h e 17h30",
+          "expectedResult": "Aumentar em 15% o fluxo de clientes nos horários de menor movimento da tarde",
+          "createdByParticipantId": "part-ana",
+          "createdAt": "2026-12-01T09:45:00.000Z"
+        },
+        {
+          "id": "init-7",
+          "howCanWe": "Como podemos simplificar o fechamento diário de caixa para terminar em até 15 minutos?",
+          "forWhom": "Operadores de caixa e setor financeiro",
+          "whoActs": "Carla Mendes e equipe do caixa",
+          "when": "Fechamento noturno às 21h",
+          "expectedResult": "Reduzir o tempo de conferência de 45 minutos para 15 minutos sem divergências",
+          "createdByParticipantId": "part-carla",
+          "createdAt": "2026-12-01T09:50:00.000Z"
+        },
+        {
+          "id": "init-8",
+          "howCanWe": "Como podemos criar um cartão fidelidade simples para clientes frequentes do café expresso?",
+          "forWhom": "Clientes que tomam café na loja pelo menos 3x por semana",
+          "whoActs": "Ana Clara e Diego Souza",
+          "when": "Durante todo o horário comercial",
+          "expectedResult": "Fidelizar 80 clientes recorrentes no primeiro mês com aumento de vendas de acompanhamentos",
+          "createdByParticipantId": "part-ana",
+          "createdAt": "2026-12-01T09:55:00.000Z"
+        }
+      ],
+      "votes": [
+        {
+          "participantId": "part-ana",
+          "allocations": [
+            { "initiativeId": "init-1", "weight": 11 },
+            { "initiativeId": "init-3", "weight": 7 },
+            { "initiativeId": "init-2", "weight": 5 },
+            { "initiativeId": "init-6", "weight": 3 },
+            { "initiativeId": "init-8", "weight": 2 }
+          ],
+          "isDraft": false,
+          "updatedAt": "2026-12-02T11:00:00.000Z"
+        },
+        {
+          "participantId": "part-bruno",
+          "allocations": [
+            { "initiativeId": "init-2", "weight": 11 },
+            { "initiativeId": "init-1", "weight": 7 },
+            { "initiativeId": "init-4", "weight": 5 },
+            { "initiativeId": "init-6", "weight": 3 },
+            { "initiativeId": "init-5", "weight": 2 }
+          ],
+          "isDraft": false,
+          "updatedAt": "2026-12-02T11:15:00.000Z"
+        },
+        {
+          "participantId": "part-carla",
+          "allocations": [
+            { "initiativeId": "init-1", "weight": 11 },
+            { "initiativeId": "init-7", "weight": 7 },
+            { "initiativeId": "init-4", "weight": 5 },
+            { "initiativeId": "init-2", "weight": 3 },
+            { "initiativeId": "init-3", "weight": 2 }
+          ],
+          "isDraft": false,
+          "updatedAt": "2026-12-02T11:30:00.000Z"
+        },
+        {
+          "participantId": "part-diego",
+          "allocations": [
+            { "initiativeId": "init-3", "weight": 11 },
+            { "initiativeId": "init-5", "weight": 7 },
+            { "initiativeId": "init-1", "weight": 5 },
+            { "initiativeId": "init-2", "weight": 3 },
+            { "initiativeId": "init-8", "weight": 2 }
+          ],
+          "isDraft": false,
+          "updatedAt": "2026-12-02T11:45:00.000Z"
+        }
+      ],
+      "pdsaTracking": {
+        "companyStory": "Somos uma padaria e café de bairro com 14 funcionários. Atendemos moradores e trabalhadores da região entre 6h30 e 21h. Nosso carro-chefe são pães artesanais, salgados e cafés. Nos últimos meses sofremos com filas longas no caixa pela manhã e sobras no fim do dia. Queremos agilizar o atendimento sem aumentar custos fixos.",
+        "week1Summary": "Equipe levantou 8 desafios reais da operação. A redução da fila do caixa pela manhã liderou com 34 pontos e unanimidade entre os 4 votantes.",
+        "week2MvpDesign": "Criar comanda rápida em papel impresso para 'Pão + Café na Mão' com pagamento via QR Code Pix direto no balcão expresso.",
+        "week3Execution": "",
+        "week4Monitoring": "",
+        "week4Decision": "pending"
+      }
+    }
+  ]
+}

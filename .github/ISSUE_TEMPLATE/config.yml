@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Site Oficial do Ciclo4
+    url: https://pcestari.com.br/ciclo4/
+    about: Acesse a plataforma em produção
+  - name: Política de Segurança
+    url: https://github.com/paulohcprado/ciclo4/blob/main/SECURITY.md
+    about: Consulte nossas práticas de segurança e Privacy by Design

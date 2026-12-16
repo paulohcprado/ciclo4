@@ -1,0 +1,32 @@
+name: Relatar Bug
+description: Reporte um erro encontrado no Ciclo4 (Web ou Mobile).
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o comportamento inesperado.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Acesse '/'
+        2. Clique em '...'
+        3. Veja o erro
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Dispositivo / Navegador
+      options:
+        - Desktop (Chrome / Edge / Firefox)
+        - Android (Chrome / Mobile)
+        - iOS (Safari)
+    validations:
+      required: true
